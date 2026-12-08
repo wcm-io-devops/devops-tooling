@@ -26,7 +26,7 @@
 
     <release version="2.2.2" date="not released">
       <action type="update" dev="sseifert">
-        Update global-parent dependency to 83.
+        Update global-parent dependency to 84.
       </action>
       <action type="update" dev="sseifert">
         Update testing dependencies.

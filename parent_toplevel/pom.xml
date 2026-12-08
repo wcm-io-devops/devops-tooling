@@ -24,7 +24,7 @@
   <parent>
     <groupId>io.wcm.maven</groupId>
     <artifactId>io.wcm.maven.global-parent</artifactId>
-    <version>83</version>
+    <version>84-SNAPSHOT</version>
     <relativePath />
   </parent>
 
