@@ -31,6 +31,9 @@
       <action type="update" dev="sseifert">
         Update testing dependencies.
       </action>
+      <action type="update" dev="sseifert">
+        Site: Generate last published date based on the last Git commit timestamp.
+      </action>
     </release>
 
     <release version="2.2.0" date="2026-06-01">
